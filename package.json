@@ -1,0 +1,47 @@
+{
+  "name": "penguin-sampler",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@expo/cli": "^56.1.15",
+    "@expo/metro-runtime": "~56.0.13",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~56.0.5",
+    "expo-constants": "~56.0.16",
+    "expo-dev-client": "~56.0.18",
+    "expo-document-picker": "~56.0.4",
+    "expo-file-system": "~56.0.7",
+    "expo-haptics": "~56.0.3",
+    "expo-linking": "~56.0.12",
+    "expo-router": "~56.2.7",
+    "expo-sharing": "~56.0.15",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.85.3",
+    "react-native-audio-api": "^0.12.2",
+    "react-native-reanimated": "4.3.1",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "4.25.2",
+    "react-native-web": "^0.21.2",
+    "react-native-worklets": "0.8.3"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/react": "~19.2.2",
+    "jest": "^29.7.0",
+    "jest-expo": "~56.0.3",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start --dev-client",
+    "start:lan": "expo start --dev-client --host lan",
+    "start:tunnel": "expo start --dev-client --tunnel",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "ios:device": "expo run:ios --device",
+    "web": "expo start --web",
+    "test": "jest"
+  },
+  "private": true
+}
